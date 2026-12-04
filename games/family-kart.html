@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Kart — o jogo de kart com a sua família | DARO Games</title>
+<meta name="description" content="Family Kart: um jogo de kart em estilo história em quadrinhos com a sua família como pilotos. Presente perfeito para aniversários, Dia das Mães, Dia dos Pais e Natal. Peça pelo WhatsApp.">
+<meta property="og:title" content="Family Kart — sua família virou piloto!">
+<meta property="og:description" content="Jogo de kart em quadrinhos com fotos e nomes da sua família. Instalador para computador. Peça o seu pelo WhatsApp.">
+<meta property="og:image" content="../images/family-kart-capa.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="../images/daro-games-icone.svg">
+<link rel="icon" type="image/png" href="../images/daro-games-icone-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="daro-games.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="./" aria-label="DARO Games — início"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#E8322B"/><path d="M28 24 H60 A36 36 0 0 1 60 96 H28 Z" fill="#0B1026"/><path d="M46 43 L75 60 L46 77 Z" fill="#FFC531"/><rect x="88" y="13" width="9" height="9" fill="#FFC531"/><rect x="100" y="25" width="6" height="6" fill="#FFC531"/><rect x="88" y="98" width="6" height="6" fill="#0B1026" opacity=".5"/></svg><span class="brand-word">DARO<span class="games">GAMES</span></span></a>
+    <nav class="nav-links">
+      <a href="./">Todos os jogos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#pacotes">Pacotes</a>
+      <a href="#lembrancinhas">Lembrancinhas</a>
+      <a href="family-kart-demo.html" target="_blank" rel="noopener">Demo</a>
+      <a class="nav-cta" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Vi%20o%20Family%20Kart%20no%20site%20da%20DARO%20Games%20e%20quero%20um%20jogo%20com%20a%20minha%20fam%C3%ADlia%20%F0%9F%8F%81" target="_blank" rel="noopener">Quero o meu</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg" style="background-image:radial-gradient(ellipse 70% 60% at 50% 35%, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.9) 60%, #000 100%),url('../images/family-kart-praia.jpg')"></div>
+  <div class="ember-field" id="ember-field"></div>
+  <div class="container hero-inner">
+    <div class="crumbs mono"><a href="./">DARO GAMES</a> / FAMILY KART</div>
+    <div class="eyebrow"><span class="dot"></span><span class="mono">DARO GAMES · JOGO PERSONALIZADO</span></div>
+    <h1>FAMILY <span class="accent">KART</span></h1>
+    <p class="tagline">O jogo de kart em quadrinhos <strong>estrelado pela sua família.</strong></p>
+    <p class="hero-sub">Mande as fotos e os nomes pelo WhatsApp e receba um jogo de corrida com a vó, o pai, os filhos e os primos como pilotos. Vem com instalador para computador: é instalar e jogar.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-wa" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Vi%20o%20Family%20Kart%20no%20site%20da%20DARO%20Games%20e%20quero%20um%20jogo%20com%20a%20minha%20fam%C3%ADlia%20%F0%9F%8F%81" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg> Quero com a minha família</a>
+      <a class="btn btn-ghost" href="family-kart-demo.html" target="_blank" rel="noopener">▶ Jogar a demo grátis</a>
+    </div>
+    <div class="stat-strip">
+      <div><div class="num mono">8</div><div class="lbl">PILOTOS DA FAMÍLIA</div></div>
+      <div><div class="num mono">11+</div><div class="lbl">PISTAS + SECRETAS</div></div>
+      <div><div class="num mono">1–4</div><div class="lbl">JOGADORES JUNTOS</div></div>
+      <div><div class="num mono">💾</div><div class="lbl">PARA COMPUTADOR</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="como-funciona">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">001</span> / COMO FUNCIONA</div>
+    <h2 class="sec-title">Três passos e a sua família está na pista.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h4>Você manda pelo WhatsApp</h4><p>Uma foto do rosto de cada piloto, os nomes (ou apelidos) e a ocasião: aniversário, Natal, Dia das Mães… Até 8 pilotos.</p></div>
+      <div class="step"><div class="n">02</div><h4>A gente monta o jogo</h4><p>Cada foto vira avatar em estilo HQ no capacete do kart, com cor própria. Dá pra incluir uma pista da sua cidade ou da sua casa.</p></div>
+      <div class="step"><div class="n">03</div><h4>Vocês jogam juntos</h4><p>Você recebe o jogo pronto, com instalador para computador. Até 4 pessoas jogando ao mesmo tempo, com teclado ou controle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="o-que-vem">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">002</span> / O QUE VEM NO JOGO</div>
+    <h2 class="sec-title">Um jogo completo, não um cartão animado.</h2>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">🧑‍🤝‍🧑</div><h4>A família como pilotos</h4><p>Fotos viram avatares em quadrinho, com nome, cor e velocidade de cada um. O rosto aparece no kart, no placar e no pódio.</p></div>
+      <div class="feat"><div class="ic">🏁</div><h4>Mais de 11 pistas</h4><p>Cidade, praia, noite neon, velho oeste, parque de diversões, chuva e neblina… e duas pistas secretas pra quem vencer seguido.</p></div>
+      <div class="feat"><div class="ic">🏆</div><h4>Campeonato com pódio</h4><p>Copas de 4 corridas com pontos, troféu, fogos e confete para o campeão da família.</p></div>
+      <div class="feat"><div class="ic">🎮</div><h4>Até 4 jogadores</h4><p>Tela dividida no mesmo computador, com teclado ou controles de videogame (Xbox, PlayStation e genéricos).</p></div>
+      <div class="feat"><div class="ic">🎈</div><h4>Modo Batalha</h4><p>Arena com 3 balões por piloto: vence quem estourar os balões dos outros com os itens.</p></div>
+      <div class="feat"><div class="ic">⚡</div><h4>Itens e drift</h4><p>Turbo, tinta, raio, casca de laranja, escudo e balão gigante. Faça drift nas curvas para ganhar um super turbo.</p></div>
+      <div class="feat"><div class="ic">🔧</div><h4>Garagem</h4><p>Junte moedas nas pistas e troque cor, aerofólio, rodas e adesivos do kart de cada piloto.</p></div>
+      <div class="feat"><div class="ic">👻</div><h4>Recordes e fantasma</h4><p>Cada pista guarda o melhor tempo, e um kart fantasma refaz a volta do recorde pra você tentar bater.</p></div>
+      <div class="feat"><div class="ic">📖</div><h4>HQ da corrida</h4><p>No fim, os melhores momentos viram uma página de quadrinho pronta pra mandar no grupo da família.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="galeria">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">003</span> / GALERIA</div>
+    <h2 class="sec-title">Veja como fica (com uma família de exemplo).</h2>
+    <div class="gallery">
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-capa.jpg"><img src="../images/family-kart-capa.jpg" alt="Tela inicial do Family Kart com os oito pilotos da família de exemplo" loading="lazy"><figcaption><span class="t">Tela inicial</span><span class="d mono">SUA FAMÍLIA NA CAPA</span></figcaption></figure>
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-pilotos.jpg"><img src="../images/family-kart-pilotos.jpg" alt="Escolha de pilotos com os cards de cada integrante da família" loading="lazy"><figcaption><span class="t">Escolha de pilotos</span><span class="d mono">ATÉ 8</span></figcaption></figure>
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-praia.jpg"><img src="../images/family-kart-praia.jpg" alt="Corrida na Praia do Pôr do Sol com coqueiros e mar ao fundo" loading="lazy"><figcaption><span class="t">Praia do Pôr do Sol</span><span class="d mono">CORRIDA</span></figcaption></figure>
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-quatro.jpg"><img src="../images/family-kart-quatro.jpg" alt="Tela dividida em quatro jogadores no Reino da Diversão" loading="lazy"><figcaption><span class="t">4 jogadores</span><span class="d mono">TELA DIVIDIDA</span></figcaption></figure>
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-garagem.jpg"><img src="../images/family-kart-garagem.jpg" alt="Garagem personalizando o kart com aerofólio de jato, rodas douradas e chamas" loading="lazy"><figcaption><span class="t">Garagem</span><span class="d mono">PERSONALIZE O KART</span></figcaption></figure>
+      <figure class="shot" tabindex="0" data-full="../images/family-kart-podio.jpg"><img src="../images/family-kart-podio.jpg" alt="Pódio do campeonato com troféu e confete" loading="lazy"><figcaption><span class="t">Pódio do campeonato</span><span class="d mono">COPA FAMÍLIA</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="extras">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">004</span> / PERSONALIZAÇÕES</div>
+    <h2 class="sec-title">Dá pra deixar o jogo com a cara de vocês.</h2>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">🏡</div><h4>Pista da sua cidade ou da sua casa</h4><p>A gente desenha uma pista com os pontos marcantes da sua cidade, do sítio, da chácara ou do bairro, a partir de fotos.</p></div>
+      <div class="feat"><div class="ic">🎂</div><h4>Tela de homenagem</h4><p>“Feliz aniversário, Vó Maria!” na abertura e no pódio, com o nome do evento no campeonato.</p></div>
+      <div class="feat"><div class="ic">🎨</div><h4>Cores e apelidos</h4><p>Cada piloto com a cor favorita, o apelido de família e uma frase dele quando ultrapassa os outros.</p></div>
+      <div class="feat"><div class="ic">🎵</div><h4>Trilha sonora</h4><p>Músicas de fundo escolhidas por vocês, desde que sejam próprias ou de uso liberado.</p></div>
+      <div class="feat"><div class="ic">🏢</div><h4>Versão para empresas</h4><p>“Copa da Equipe” para confraternizações, com os colaboradores como pilotos e o logo da empresa.</p></div>
+      <div class="feat"><div class="ic">🏆</div><h4>Campeão na abertura</h4><p>O nome e a foto do campeão da família em destaque na tela inicial, até a próxima disputa.</p></div>
+    </div>
+    <div class="occ">
+      <span>🎁 Lembrancinha de festa</span><span>🎂 Aniversários</span><span>💐 Dia das Mães</span><span>👔 Dia dos Pais</span><span>🎄 Natal</span><span>👶 Chá revelação</span><span>💍 Bodas</span><span>🎓 Formaturas</span><span>🏢 Festa da empresa</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="pacotes">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">005</span> / PACOTES</div>
+    <h2 class="sec-title">Escolha o pacote e chame no WhatsApp.</h2>
+    <div class="plans">
+      <div class="plan">
+        <div class="tag mono">PARA COMEÇAR</div>
+        <h3>Básico</h3><div class="for">A família inteira na pista</div>
+        <ul><li>Até 8 pilotos com foto e nome</li><li>Todas as pistas do jogo</li><li>Campeonato, Batalha e Garagem</li><li>Até 4 jogadores</li><li>Instalador para computador</li><li>Funciona sem internet</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20pacote%20B%C3%81SICO%20do%20Family%20Kart%20%F0%9F%8F%81" target="_blank" rel="noopener">Pedir o Básico</a>
+      </div>
+      <div class="plan hot">
+        <div class="tag mono">★ O MAIS PEDIDO</div>
+        <h3>Festa</h3><div class="for">Presente de aniversário e datas especiais</div>
+        <ul><li>Tudo do Básico</li><li class="plus">Tela de homenagem com o nome do aniversariante</li><li class="plus">Campeonato com o nome do evento</li><li class="plus">Apelidos e frases de cada piloto</li></ul>
+        <a class="btn btn-wa" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20pacote%20FESTA%20do%20Family%20Kart%20%F0%9F%8E%82" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg> Pedir o Festa</a>
+      </div>
+      <div class="plan">
+        <div class="tag mono">EXCLUSIVO</div>
+        <h3>Premium</h3><div class="for">Uma pista que é só de vocês</div>
+        <ul><li>Tudo do Festa</li><li class="plus">Pista da sua cidade, casa ou chácara</li><li class="plus">Campeão em destaque na tela inicial</li><li class="plus">Trilha sonora escolhida por vocês</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20pacote%20PREMIUM%20do%20Family%20Kart%20com%20uma%20pista%20personalizada%20%F0%9F%8F%A1" target="_blank" rel="noopener">Pedir o Premium</a>
+      </div>
+    </div>
+    <p class="note">Valores e prazos sob consulta pelo WhatsApp. O jogo é entregue em formato digital.</p>
+  </div>
+</section>
+
+<section class="block" id="lembrancinhas">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">006</span> / LEMBRANCINHAS</div>
+    <h2 class="sec-title">A lembrancinha que os convidados vão jogar.</h2>
+    <p class="sec-body">Em vez de doce ou chaveiro, cada convidado leva para casa o Family Kart da festa: o aniversariante e a família como pilotos, com o nome e a data do evento na tela inicial. Cada um recebe a sua cópia do jogo para instalar no computador.</p>
+    <div class="steps">
+      <div class="step"><div class="n">🎂</div><h4>Personalizado com a festa</h4><p>Nome do aniversariante, idade, data e tema da festa na abertura do jogo e no pódio do campeonato.</p></div>
+      <div class="step"><div class="n">🎟️</div><h4>Cartão com QR Code</h4><p>Cada convidado ganha um cartãozinho (digital, pronto para imprimir) com QR Code e o link para baixar o seu jogo.</p></div>
+      <div class="step"><div class="n">💾</div><h4>Uma cópia por convidado</h4><p>O jogo completo, com instalador para computador, para jogar em casa e lembrar da festa.</p></div>
+    </div>
+    <div class="plans plans-4">
+      <div class="plan"><div class="tag mono">FESTA PEQUENA</div><h3>10 cópias</h3><div class="for">Para a família e os mais próximos</div>
+        <ul><li>Jogo personalizado da festa</li><li>10 cartões com QR Code</li><li>Instalador para computador</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20Family%20Kart%20como%20LEMBRANCINHA%20de%20festa%3A%20pacote%20de%2010%20c%C3%B3pias%20%F0%9F%8E%81" target="_blank" rel="noopener">Pedir 10 cópias</a></div>
+      <div class="plan hot"><div class="tag mono">★ FESTA MÉDIA</div><h3>20 cópias</h3><div class="for">Para a turma da escola ou do trabalho</div>
+        <ul><li>Jogo personalizado da festa</li><li>20 cartões com QR Code</li><li>Instalador para computador</li></ul>
+        <a class="btn btn-wa" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20Family%20Kart%20como%20LEMBRANCINHA%20de%20festa%3A%20pacote%20de%2020%20c%C3%B3pias%20%F0%9F%8E%81" target="_blank" rel="noopener">Pedir 20 cópias</a></div>
+      <div class="plan"><div class="tag mono">FESTA GRANDE</div><h3>30 cópias</h3><div class="for">Para festas com muitos convidados</div>
+        <ul><li>Jogo personalizado da festa</li><li>30 cartões com QR Code</li><li>Instalador para computador</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20Family%20Kart%20como%20LEMBRANCINHA%20de%20festa%3A%20pacote%20de%2030%20c%C3%B3pias%20%F0%9F%8E%81" target="_blank" rel="noopener">Pedir 30 cópias</a></div>
+      <div class="plan"><div class="tag mono">SUPER FESTA</div><h3>50 cópias</h3><div class="for">Para eventos e festas grandes</div>
+        <ul><li>Jogo personalizado da festa</li><li>50 cartões com QR Code</li><li>Instalador para computador</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Quero%20o%20Family%20Kart%20como%20LEMBRANCINHA%20de%20festa%3A%20pacote%20de%2050%20c%C3%B3pias%20%F0%9F%8E%81" target="_blank" rel="noopener">Pedir 50 cópias</a></div>
+    </div>
+    <p class="note">Mais de 50 convidados? Chame no WhatsApp e montamos um pacote sob medida. Valores e prazos sob consulta.</p>
+  </div>
+</section>
+
+<section class="block" id="demo">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">007</span> / DEMO</div>
+    <h2 class="sec-title">Experimente antes: a demo é grátis.</h2>
+    <div class="demo-box">
+      <img src="../images/family-kart-oeste.jpg" alt="Corrida no Parque Velho Oeste na demo do Family Kart" loading="lazy">
+      <div class="in">
+        <h3>Jogue com a família de exemplo</h3>
+        <p>A demo tem as duas primeiras pistas, com pilotos fictícios. A versão completa traz mais de 11 pistas, campeonato e batalha. Quer ver a sua família? Na escolha de pilotos, clique no 📷 de cada card e escolha uma foto: ela vira avatar em quadrinho na hora, só no seu computador.</p>
+        <div class="game-actions"><a class="btn btn-primary" href="family-kart-demo.html" target="_blank" rel="noopener">▶ Jogar a demo</a></div>
+        <div class="platforms mono">DEMO NO NAVEGADOR DO COMPUTADOR · 2 PISTAS · VERSÃO COMPLETA COM INSTALADOR</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="duvidas">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">008</span> / DÚVIDAS</div>
+    <h2 class="sec-title">Perguntas frequentes.</h2>
+    <div class="faq">
+      <details><summary>Em quais aparelhos funciona?</summary><p>Por enquanto, só no computador. O jogo vem com um instalador: é instalar, abrir o atalho e jogar, com teclado ou controle de videogame (Xbox, PlayStation e genéricos).</p></details>
+      <details><summary>Como eu recebo o jogo?</summary><p>Você recebe pelo WhatsApp o instalador para computador, com o passo a passo para instalar. Depois de instalado, o jogo funciona sem internet.</p></details>
+      <details><summary>Quantas pessoas podem jogar ao mesmo tempo?</summary><p>Até 4 no mesmo computador, com a tela dividida, usando teclado ou controles de videogame. Os outros pilotos da família correm controlados pelo computador.</p></details>
+      <details><summary>Que fotos eu preciso mandar?</summary><p>Uma foto de cada pessoa, de frente, com o rosto bem iluminado. Pode ser selfie. A gente recorta e transforma em avatar estilo quadrinho.</p></details>
+      <details><summary>As fotos da minha família ficam seguras?</summary><p>As fotos são usadas só para montar o seu jogo e apagadas depois da entrega. Nada é publicado nem usado em divulgação sem a sua autorização por escrito.</p></details>
+      <details><summary>Como funciona a lembrancinha para os convidados?</summary><p>A gente monta o jogo da festa (aniversariante e família como pilotos, com nome e data do evento) e entrega um cartãozinho digital para cada convidado, com QR Code e o link para baixar o instalador. Você imprime e coloca na mesa, na sacolinha ou entrega na saída.</p></details>
+      <details><summary>Quanto tempo leva?</summary><p>Depende do pacote e da época do ano. Combine a data da festa com a gente pelo WhatsApp que a gente se organiza para entregar a tempo.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="ember-field" id="ember-field-2"></div>
+  <div class="container">
+    <div class="eyebrow" style="margin:0 auto 22px; width:fit-content;"><span class="dot"></span><span class="mono">LARGADA EM 3… 2… 1…</span></div>
+    <h2>Quem da sua família vai levar o troféu?</h2>
+    <p>Chame no WhatsApp e monte o Family Kart de vocês.</p>
+    <a class="btn btn-wa" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Vi%20o%20Family%20Kart%20no%20site%20da%20DARO%20Games%20e%20quero%20um%20jogo%20com%20a%20minha%20fam%C3%ADlia%20%F0%9F%8F%81" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg> Falar no WhatsApp</a>
+  </div>
+</section>
+
+<section class="block" id="outros-jogos">
+  <div class="container">
+    <div class="sec-eyebrow mono"><span class="n">+</span> / OUTROS JOGOS DA DARO GAMES</div>
+    <h2 class="sec-title">Continue explorando.</h2>
+    <div class="other-games">
+      <a class="og-card" href="turbo-brasil.html"><img src="../images/turbo-brasil-capa.jpg" alt="" loading="lazy"><div><span class="k mono">CORRIDA ARCADE</span><h4>Turbo Brasil</h4><p>22 pistas pelo Brasil, do asfalto à neve.</p></div></a>
+      <a class="og-card" href="jornada-do-cavaleiro.html"><img src="../images/jornada-capa.jpg" alt="" loading="lazy"><div><span class="k mono">PLATAFORMA 2D</span><h4>Jornada do Cavaleiro</h4><p>Aventura medieval em pixel art com 20 fases.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="4" y="4" width="112" height="112" rx="26" fill="#E8322B"/><path d="M28 24 H60 A36 36 0 0 1 60 96 H28 Z" fill="#0B1026"/><path d="M46 43 L75 60 L46 77 Z" fill="#FFC531"/><rect x="88" y="13" width="9" height="9" fill="#FFC531"/><rect x="100" y="25" width="6" height="6" fill="#FFC531"/><rect x="88" y="98" width="6" height="6" fill="#0B1026" opacity=".5"/></svg><span>DARO GAMES</span></div>
+        <p class="footer-tag">Estúdio independente de jogos. A divisão de jogos da DARO Tech, feita no Brasil.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5 class="mono">JOGOS</h5>
+          <a href="family-kart.html">Family Kart</a>
+          <a href="turbo-brasil.html">Turbo Brasil</a>
+          <a href="jornada-do-cavaleiro.html">Jornada do Cavaleiro</a>
+          <a href="https://daro-games.itch.io/" target="_blank" rel="noopener">DARO Games no itch.io</a>
+        </div>
+        <div class="footer-col">
+          <h5 class="mono">DARO TECH</h5>
+          <a href="../">Início</a>
+          <a href="../#servicos">Serviços</a>
+          <a href="https://daro-desk.vercel.app/" target="_blank" rel="noopener">DARO Desk</a>
+          <a href="https://daro-connect.vercel.app/" target="_blank" rel="noopener">DARO Connect</a>
+        </div>
+        <div class="footer-col">
+          <h5 class="mono">CONTATO</h5>
+          <a href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Vi%20o%20Family%20Kart%20no%20site%20da%20DARO%20Games%20e%20quero%20um%20jogo%20com%20a%20minha%20fam%C3%ADlia%20%F0%9F%8F%81" target="_blank" rel="noopener">WhatsApp (11) 93083-7493</a>
+          <a href="mailto:DAROTech.corp@gmail.com">DAROTech.corp@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DARO Games · uma divisão da DARO Tech · Todos os direitos reservados. Proibida a distribuição dos jogos sem autorização.<span class="visit-count mono" id="visitas" hidden> · 👁 <b id="visitas-n">0</b> visitas</span></span>
+      <span class="mono">FAMILY KART</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511930837493?text=Ol%C3%A1%21%20Vi%20o%20Family%20Kart%20no%20site%20da%20DARO%20Games%20e%20quero%20um%20jogo%20com%20a%20minha%20fam%C3%ADlia%20%F0%9F%8F%81" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada"><img id="lightbox-img" src="" alt=""><div class="cap" id="lightbox-cap"></div></div>
+<script>
+(function(){
+  "use strict";
+  var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // faíscas em pixel (douradas e coral)
+  function brasas(id, total){
+    var campo = document.getElementById(id);
+    if(!campo || reduz) return;
+    var cores = ['#f5c542', '#ff6a55', '#ffd97a', '#4ee8ff'];
+    for(var i = 0; i < total; i++){
+      var e = document.createElement('div');
+      e.className = 'ember';
+      var t = 3 + Math.floor(Math.random() * 4);
+      e.style.width = t + 'px'; e.style.height = t + 'px';
+      var cor = cores[Math.random() < 0.85 ? Math.floor(Math.random() * 3) : 3];
+      e.style.background = cor;
+      e.style.left = (Math.random() * 100) + '%';
+      e.style.animationDuration = (5 + Math.random() * 6) + 's';
+      e.style.animationDelay = (Math.random() * 8) + 's';
+      campo.appendChild(e);
+    }
+  }
+  brasas('ember-field', 30);
+  brasas('ember-field-2', 18);
+
+  // galeria ampliada
+  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lightbox-img'), lbCap = document.getElementById('lightbox-cap');
+  function abrir(fig){
+    var img = fig.querySelector('img');
+    lbImg.src = fig.getAttribute('data-full'); lbImg.alt = img.alt;
+    lbCap.textContent = fig.querySelector('.t').textContent + ' · ' + fig.querySelector('.d').textContent;
+    lb.classList.add('open');
+  }
+  function fechar(){ lb.classList.remove('open'); lbImg.src = ''; }
+  document.querySelectorAll('.shot').forEach(function(fig){
+    fig.addEventListener('click', function(){ abrir(fig); });
+    fig.addEventListener('keydown', function(ev){ if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); abrir(fig); } });
+  });
+  lb.addEventListener('click', fechar);
+  document.addEventListener('keydown', function(ev){ if(ev.key === 'Escape') fechar(); });
+})();
+</script>
+
+<script>
+// contador de visitas (conta 1 vez por sessão)
+(function(){
+  var ja=false;try{ja=sessionStorage.getItem('dt-visita')==='1'}catch(e){}
+  fetch('/api/visitas'+(ja?'?ver=1':'')).then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(!j||!j.visitas)return;try{sessionStorage.setItem('dt-visita','1')}catch(e){}
+    document.getElementById('visitas-n').textContent=j.visitas.toLocaleString('pt-BR');
+    document.getElementById('visitas').hidden=false;
+  }).catch(function(){});
+})();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
